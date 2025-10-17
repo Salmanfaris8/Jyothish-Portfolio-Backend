@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1757936279108,
+    "heading": "Heal Hub",
+    "description": "Heal Hub offers easy appointment booking, doctor search, online payments, and home care services. With an AI-powered symptom checker and a user-friendly design, we make healthcare accessible and efficient.",
+    "image": "/uploads/1757936278965-heal.png",
+    "fullImage": "/uploads/1757936278987-heal.png"
+  },
+  {
+    "id": 1757936798207,
+    "heading": "Zap Meals",
+    "description": "Zap Meals is your go-to food delivery service, bringing delicious meals straight to your door with just a few taps. Whether you're craving your favorite comfort food or exploring new culinary delights, Zap Meals offers a wide variety of options from local restaurants and chefs. Our user-friendly app ensures that ordering your next meal is quick, simple, and hassle-free.",
+    "image": "/uploads/1757936798070-zap.png",
+    "fullImage": "/uploads/1757936798071-zap.png"
+  },
+  {
+    "id": 1757936894841,
+    "heading": "Sizzle Skillet",
+    "description": "Sizzle skillet is a premium yet approachable brand for culinary tools.It’s designed for home cooks and professional chefs who value durability, functionality, and style. The brand embodies passion for cooking, innovation and the artistry of great food.",
+    "image": "/uploads/1757936894786-sizzle.png",
+    "fullImage": "/uploads/1757936894789-sizzle.png"
+  }
+]
