@@ -164,4 +164,4 @@ app.get("/", (req, res) => {
 
 // -------------------- START SERVER -------------------- //
 const PORT = 5000;
-app.listen(PORT, () => console.log(`Server running on http://192.168.1.33:${PORT}`));
+app.listen(PORT, () => console.log(`Server running on ${PORT}`));
